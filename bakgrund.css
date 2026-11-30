@@ -101,9 +101,22 @@ h1 {
     cursor: pointer;
     margin: 0 5px;
 }
+
+a.nivaa-knapp {
+    display: inline-block;
+    color: inherit;
+    text-decoration: none;
+    background-color: #f9b32b;
+    border: none;
+    border-radius: 10px;
+    padding: 8px 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 0 px;
+}
  
 .nivaa-knapp:hover {
-    background-color: hsl(58, 97%, 50%);
+    background-color: #f0af2b;
 }
 
 .pause-meny[hidden] {
