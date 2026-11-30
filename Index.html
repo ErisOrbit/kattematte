@@ -11,11 +11,11 @@
 
     <div class="app-container">
         <img src="./cat.png" alt="kattematte" class="katt">
-        <h1>KATTE MATE</h1>
+        <h1>😺KATTE MATE😺</h1>
 
-        <!-- Nivåvalg (fra flytskjemaet) -->
+        <!-- Nivåvalg -->
         <div id="nivaa-velger" style="margin-bottom: 15px;">
-            <p>Velg nivå:</p>
+            <p class="v1">Velg nivå:</p>
             <button class="nivaa-knapp" onclick="startSpill('lett')">Lett</button>
             <button class="nivaa-knapp" onclick="startSpill('middels')">Middels</button>
             <button class="nivaa-knapp" onclick="startSpill('vanskelig')">Vanskelig</button>
@@ -49,11 +49,11 @@
             <button class="spill-knapp" onclick="sjekkSvar(this)">-</button>
         </div>
 
-        <!-- Kattens tilbakemelding -->
-        <div style="margin-top: 20px;">
-            <h3>Hei! Jeg er KatteMate!</h3>
-            <p id="katte-melding">Svar riktig for å samle poeng.</p>
-        </div>
+        <p id="katte-melding" aria-live="polite">Svar riktig for å samle poeng.</p>
+
+        <footer>
+            <p>© 2026 KatteMate. Alle rettigheter reservert.</p>
+        </footer>
     </div>
 
     <div id="pause-meny" class="pause-meny" hidden>
